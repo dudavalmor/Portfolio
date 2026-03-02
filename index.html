@@ -46,6 +46,41 @@
         </article>
     </section>
 
+    <section id="habilidades">
+        <h2>Habilidades e Tecnologias</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Tecnologia</th>
+                    <th>Nível</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Java</td>
+                    <td>Intermediário</td>
+                </tr>
+                <tr>
+                    <td>MySQL</td>
+                    <td>Intermediário</td>
+                </tr>
+                <tr>
+                    <td>HTML</td>
+                    <td>Iniciante</td>
+                </tr>
+                <tr>
+                    <td>CSS</td>
+                    <td>Iniciante</td>
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td>Iniciante</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </section>
+
     <footer>
         <p>Direitos reservados a Eduarda</p>
         <section id="contato">
@@ -54,6 +89,34 @@
                 Email: <a href="mailto:eduarda.bserrano@gmail.com">eduarda.bserrano@gmail.com</a> <br>
                 Telefone: <a href="tel: (21) 99999-9999">(21) 99999-9999</a>
             </address>
+
+            <p>Entre em contato.</p>
+            <form action="">
+                <label for="nome">Nome: </label>
+                <input type="text" id="nome" name="nome" required><br>
+
+                <label for="email">Email: </label>
+                <input type="email" id="email" name="email" required><br>
+
+                <label for="telefone">Telefone: </label>
+                <input type="tel" id="telefone" name="telefone"><br>
+
+                <label for="assunto">Assunto: </label>
+                <select name="assunto" id="assunto">
+                    <option value="orcamento">Orçamento</option>
+                    <option value="duvida">Dúvida</option>
+                    <option value="outro">Outros</option>
+                </select><br>
+
+                <label for="mensagem">Mensagem: </label><br>
+                <textarea name="mensagem" id="mensagem" cols="20" rows="5" required></textarea><br> 
+
+                <input type="checkbox" id="inscricao" name="inscricao">
+                <label for="inscricao">Deseja receber minha newsletter?</label><br>
+
+                <input type="subimit" value="Enviar mensagem">
+
+            </form>
         </section>
     </footer>
 </body>
